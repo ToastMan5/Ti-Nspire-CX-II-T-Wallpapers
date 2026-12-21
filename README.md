@@ -17,4 +17,7 @@ python make_wallpaper.py a.jpg b.png c.jpg --dim 0.7 --outdir wallpapers
 This writes wp1.bin.tns, wp2.bin.tns, ... into wallpapers/, numbered in the order you list the images. --dim 0.7 darkens them (0 to 1); --fit letterboxes instead of cropping to fill.
 
 With the TI computer software, create a folder called wallpapers in Documents on the calculator and copy the wpN.bin.tns files into it. Copy wphome.tns into Documents.
+The required files can be found in wallpapers.zip in Releases
 Run Ndless, then run wphome. The first run installs the wallpaper patch, any runs after that opens a selection screen
+
+
