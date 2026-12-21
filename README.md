@@ -11,7 +11,8 @@ Ndless
 Python 3 and Pillow to convert images
 
 Convert your pictures on the computer:
-pip install pillow
+pip install pillow 
+
 python make_wallpaper.py a.jpg b.png c.jpg --dim 0.7 --outdir wallpapers
 
 This writes wp1.bin.tns, wp2.bin.tns, ... into wallpapers/, numbered in the order you list the images. --dim 0.7 darkens them (0 to 1); --fit letterboxes instead of cropping to fill.
